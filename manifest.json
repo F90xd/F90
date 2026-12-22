@@ -1,7 +1,7 @@
 {
-  "name": "موقع مجلس القمة",
-  "short_name": "مجلس القمة",
-  "description": "موقع مجلس القمة للشحن",
+  "name": "اف تسعين حساب حرق",
+  "short_name": "اف تسعين",
+  "description": "موقع حساب حرق في اي بي",
   "start_url": "/F90/",
   "scope": "/F90/",
   "display": "standalone",
